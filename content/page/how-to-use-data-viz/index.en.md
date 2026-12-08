@@ -21,6 +21,7 @@ Here is a guide to the data visualization tools available, organized by purpose.
 - [Create data maps by prefecture or municipality](#create-data-maps-by-prefecture-or-municipality)
 - [Create world data maps](#create-world-data-maps)
 - [Map flows between places](#map-flows-between-places)
+- [Style raster data such as elevation and satellite imagery](#style-raster-data-such-as-elevation-and-satellite-imagery)
 - [Network visualization](#network-visualization)
 - [Text visualization](#text-visualization)
 - [Code-based quick visualization](#code-based-quick-visualization)
@@ -209,6 +210,17 @@ Here is a guide to the data visualization tools available, organized by purpose.
     image="/images/cover_weighted-directed-flow-map.png"
     site="dataviz.jp"
     description="Map movements and trade between places as directed, weighted flows"
+>}}
+{{< /external-link-card >}}
+
+## Style raster data such as elevation and satellite imagery
+
+{{< external-link-card
+    url="https://raster-style-editor.dataviz.jp/"
+    title="Raster Data Editor"
+    image="/images/cover_raster-style-editor.png"
+    site="dataviz.jp"
+    description="Style raster data such as elevation and satellite imagery with sliders, then export the settings as code"
 >}}
 {{< /external-link-card >}}
 

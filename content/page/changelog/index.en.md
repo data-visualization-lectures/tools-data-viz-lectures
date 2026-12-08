@@ -1,7 +1,7 @@
 ---
 title: "Changelog"
 slug: "changelog"
-date: 2026-11-27
+date: 2026-12-08
 ---
 
 
@@ -17,6 +17,10 @@ And more. This list will be updated as needed.
 
 
 ## Changelog
+
+### December 8, 2026 (Visualization)
+
+- Added a new tool, "Raster Data Editor". Set the look of raster data such as elevation, population density, and satellite imagery with sliders, then export it as MapLibre GL JS or OpenLayers code, or as a kepler.gl style.
 
 ### November 27, 2026 (Visualization)
 
