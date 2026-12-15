@@ -1,7 +1,7 @@
 ---
 title: "Changelog"
 slug: "changelog"
-date: 2026-12-08
+date: 2026-12-15
 ---
 
 
@@ -17,6 +17,10 @@ And more. This list will be updated as needed.
 
 
 ## Changelog
+
+### December 15, 2026 (Visualization)
+
+- Added a new tool, "Distance Cartogram". Redraw Japan’s 47 prefectures so that distance from a chosen origin shows travel time or cost.
 
 ### December 8, 2026 (Visualization)
 

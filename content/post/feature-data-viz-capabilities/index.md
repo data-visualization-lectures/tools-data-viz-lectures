@@ -158,6 +158,14 @@ image: "/images/features/feature-data-viz-capabilities.png"
     description="47都道府県の値を円・正方形の面積で比較"
 >}}
 {{< /external-link-card >}}
+{{< external-link-card
+    url="https://distance-cartogram.dataviz.jp/"
+    title="距離カルトグラム"
+    image="/images/cover_distance-cartogram.png"
+    site="dataviz.jp"
+    description="起点からの所要時間を距離に置き換えた日本地図"
+>}}
+{{< /external-link-card >}}
 
 {{< external-link-card
     url="https://tilegrams.dataviz.jp/"
