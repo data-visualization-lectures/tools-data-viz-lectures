@@ -29,9 +29,8 @@ The tool covers Japan’s 47 prefectures.
 
 - Input formats: automatically detects a long table (origin, destination, value) or a matrix with prefectures on both axes
 - Prefecture matching: names or codes (`13`, `130001`)
-- Public controls: switch the origin, switch between the original map and the cartogram, switch the value column (rail, air, car and so on)
+- Public controls: switch the origin, switch between the original map and the cartogram, switch the value column (rail, air, car and so on), play the smoothing, and show or hide place dots, place names, prefecture borders and the original coastline
 - Units: read from a bracket in the header, such as "Travel time (min)", and editable
-- Style: smoothing, and visibility of place dots, place names, prefecture borders and the original coastline
 - Annotations: title, source, source URL and legend position
 - Export: SVG / PNG / CSV / JSON
 - Sharing: publish a public page (`share.html?id=`) and an embed code from a saved project
@@ -42,7 +41,7 @@ The tool covers Japan’s 47 prefectures.
 1. Upload a CSV or TSV file, or load the sample data
 2. In Mapping, check the origin column, the destination column and the unit
 3. Below the map, choose the origin and the value column, and compare the original map with the cartogram
-4. Adjust smoothing and visible elements in Style, and the title, source and legend in Annotate
+4. Adjust smoothing and visible elements below the map, and the title, source and legend in Annotate
 5. Export an image, or save the project and share it publicly if needed
 
 ## Data format
