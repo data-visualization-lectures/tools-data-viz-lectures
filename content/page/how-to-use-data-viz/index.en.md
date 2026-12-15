@@ -189,6 +189,14 @@ Here is a guide to the data visualization tools available, organized by purpose.
     description="Compare values for Japan’s 47 prefectures using circle or square areas"
 >}}
 {{< /external-link-card >}}
+{{< external-link-card
+    url="https://distance-cartogram.dataviz.jp/"
+    title="Distance Cartogram"
+    image="/images/cover_distance-cartogram.png"
+    site="dataviz.jp"
+    description="A map of Japan redrawn so that distance from an origin shows travel time"
+>}}
+{{< /external-link-card >}}
 
 
 ## Create world data maps
